@@ -1,0 +1,12 @@
+[project]
+name = "video-to-size"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ffmpeg-python>=0.2.0",
+]
+
+[project.scripts]
+video_to_size = "video_to_size.main:main"
